@@ -3,12 +3,12 @@
 <div align="center">
 
 <a href="https://github.com/joppe2001">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Founder+%26+lead+dev+of+Brave+Frontier+Revival;C%2B%2B+game+servers+for+a+13k%2B+community;Rust+%2B+Tauri+desktop+apps;Reverse+engineering%2C+infra+%26+gamedev" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Founder+%26+lead+dev+of+Brave+Frontier+Revived;C%2B%2B+game+servers+for+a+33k%2B+community;Rust+%2B+Tauri+desktop+apps;Reverse+engineering%2C+infra+%26+gamedev" alt="Typing intro" />
 </a>
 
 <p>
   <a href="https://bfrevive.net"><img src="https://img.shields.io/badge/bfrevive.net-live-1f6feb?style=for-the-badge&logo=cloudflare&logoColor=white" alt="bfrevive.net" /></a>
-  <a href="https://discord.gg/bfrevived"><img src="https://img.shields.io/badge/community-13k%2B-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord community" /></a>
+  <a href="https://discord.gg/bfrevived"><img src="https://img.shields.io/badge/community-33k%2B-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord community" /></a>
   <a href="mailto:joppe.montezinos@gmail.com"><img src="https://img.shields.io/badge/email-say%20hi-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Utrecht-NL-f97316?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Utrecht, NL" />
 </p>
@@ -21,7 +21,7 @@ I'm a full-stack and systems developer from Utrecht who likes owning a project e
 
 ### 🚀 What I'm building right now
 
-**Founder & lead developer of [Brave Frontier Revival](https://bfrevive.net)**, a community revival of the mobile RPG *Brave Frontier* after its official servers shut down. I write and run the whole stack, and since launch on **15 October 2026** the community has grown past **13,000 members**.
+**Founder & lead developer of [Brave Frontier Revived](https://bfrevive.net)**, a community revival of the mobile RPG *Brave Frontier* after its official servers shut down. I write and run the whole stack, and since launch on **15 October 2026** the community has grown past **33,000 members** on Discord.
 
 - 🎮 **Game server**: a C++23 server on [Drogon](https://github.com/drogonframework/drogon) that speaks the original client's protocol, with 221 request handlers covering quests, summons, guilds, raids, arena and more
 - 🔬 **Reverse engineering**: decoding the client's tables and protocol, and patching the Android client's native ARM library to fix bugs and add features
